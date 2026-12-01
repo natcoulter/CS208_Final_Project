@@ -1,8 +1,29 @@
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+:root {
+  --dark-green: #10291D;
+  --saffron: #F7C64A;
+  --seasalt: #F7F7F7;
+  --cool-gray: #8C92AC;
+  --black: #000000;
 }
 
-a {
-  color: #00B7FF;
+body {
+  margin: 0;
+  background-color: var(--seasalt);
+  color: var(--black);
+  font-family: 'Montserrat', cursive;
+  font-weight: 400;
+}
+
+.company-brand {
+  font-family: 'Italianno', cursive;
+  color: var(--saffron);
+  font-weight: 400;
+  font-size: 2.5rem;
+  line-height: 1;
+
+.footer {
+  margin-top: auto;
+  border-bottom: none;
+  border-top: 2px solid var(--saffron);
+
 }
