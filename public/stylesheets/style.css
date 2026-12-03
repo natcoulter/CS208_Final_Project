@@ -1,29 +1,78 @@
 :root {
-  --dark-green: #10291D;
-  --saffron: #F7C64A;
-  --seasalt: #F7F7F7;
-  --cool-gray: #8C92AC;
+  --dark-green: #10291D; /* Used for dark backgrounds on pages, or sections of pages. */
+  --saffron: #F7C64A; /* Used for dividing lines, decorative elements, and the logo when on a dark background */
+  --seasalt: #F7F7F7; /* Used for backgrounds, and text on colored backgrounds */
+  --cool-gray: #8C92AC; /* Used very sparingly for tertiary elements and small details */
   --black: #000000;
 }
 
-body {
+* {
+  box-sizing: border-box;
+  padding: 0;
   margin: 0;
+}
+
+.partition {
+  margin: 0 auto;
+  padding: 0 2rem;
+  max-width: 1200px;
+}
+
+body {
   background-color: var(--seasalt);
   color: var(--black);
-  font-family: 'Montserrat', cursive;
+  font-family: 'Montserrat', sans-serif;
   font-weight: 400;
+  line-height: 2;
+  display: flex;
+  flex-direction: column;
 }
 
 .company-brand {
   font-family: 'Italianno', cursive;
   color: var(--saffron);
   font-weight: 400;
-  font-size: 2.5rem;
+  font-size: 4rem;
   line-height: 1;
-
-.footer {
-  margin-top: auto;
-  border-bottom: none;
-  border-top: 2px solid var(--saffron);
-
+  padding: 1rem;
 }
+
+.header-background {
+  background-color: var(--dark-green);
+  color: var(--seasalt);
+  border-bottom: 4px solid var(--saffron);
+  padding: 1rem 2rem;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  gap: 1rem;
+}
+
+/* Home Page (index.pug) */
+.hero-inner {
+  text-align: center;
+  padding: 2rem;
+} 
+
+/* Info partitions */
+.info-header {
+  background-color: var(--cool-gray);
+  padding-left: 2rem;
+}
+.info-grid {
+  border: 1px solid var(--cool-gray);
+  border-bottom: 4px solid var(--saffron);
+  border-top: 2px dashed var(--cool-gray);
+  padding-left: 4rem;
+  padding-top: 1rem;
+}
+
+/* 
+References
+- https://www.colorhexa.com/8c92ac Cool Gray Hex Code
+*/

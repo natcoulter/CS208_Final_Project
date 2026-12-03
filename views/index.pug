@@ -1,23 +1,46 @@
 extends layout
 
 block content
-  h1= title
-  p Welcome to #{title}
-  ol
-  each val in todos
-    li
-      span= val.task + ' - '
-      if val.completed > 0
-        span Completed
-      else
-        span Not Completed
-      form(method='POST' action='/delete')
-        input(type='hidden', name='id', value=val.id)
-        button(type='submit') Delete
 
-  hr
-  h2 Add a new task
-  form(method='POST' action='/create')
-    label(for='task') Task:
-    input(type='text', name='task', id='task', required)
-    button(type='submit') Create Task
+  section.hero.header-background
+    .partition.hero-inner
+      h1.company-brand Downtown Donuts 
+      p Family-Owned Since 1992
+
+  section.info
+    h2.info-header About Us
+    .partition.info-grid 
+      article.info-box 
+        h3 OPEN DAILY 
+        p Mon-Fri 6AM-6PM
+        p Sat-Sun 7AM-4PM
+
+      article.info-box 
+        h3 CONTACT OR VISIT
+        p (555) 867-5309
+        p 123 Main Street, Downtown 
+
+        article.info-box 
+        h3 ORDER ONLINE 
+        a.button-m(href="https://www.doordash.com" target="_blank") DoorDash
+        a.button-m(href="https://www.ubereats.com" target="_blank") UberEats
+        a.button-m(href="https://www.grubhub.com" target="_blank") GrubHub    
+
+  section.favorites 
+    h2.info-header Fan Favorites 
+    p.info-header Try some our customers' favorite items! 
+    .partition.info-grid 
+      article.info-box 
+        h3 Classic Glazed 
+        p Our legendary original - light, fluffly, and perfectly glazed 
+      article.info-box 
+        h3 Chocolate Old Fashioned 
+        p Sour cream donut with rich chocolate glaze 
+      article.info-box 
+        h3 Vanilla Chai Latte 
+        p Spiced chai with vanilla and steamed milk 
+      article.info-box 
+        h3 Mocha
+        p Espresso, chocolate, steamed milk, whipped cream
+
+        
