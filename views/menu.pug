@@ -4,19 +4,25 @@ extends layout
 
 block content 
 
-    section.page-section 
-        .container 
+    section.menu.header-background
+        .partition
             h1 Menu
     
-    .container.menu-section(aria-labelledby='donuts-heading')
-        h2#donuts-heading.menu-section-title Signature Donuts 
-        p Handcrafted fresh every morning
-        .info-grid 
-            article.menu-item
-                .menu-item-head
-                    h3 Classic Glazed
-                    span menu.price $2.50
-                p.item-desc Our legendary original - light, fluffy, and perfectly glazed 
-            article.menu-item 
-                .menu-item-head 
-                    h3
+    section.donuts 
+        h2.info-header Signature Donuts 
+        .partition.info-grid 
+            
+            article.info-box 
+            h3 Classic Glazed - $2.50
+            p Our legendary original - light, fluffy, and perfectly glazed
+
+            article.info-box
+            h3 Maple Bacon Bar - $3.75
+            p Rich maple glaze topped with crispy applewood bacon
+
+            article.info-box 
+            h3 Boston Cream - $3.50
+            p Bavarian cream filling, dark chocolate ganache topping
+
+            
+

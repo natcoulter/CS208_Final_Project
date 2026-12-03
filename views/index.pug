@@ -2,14 +2,19 @@ extends layout
 
 block content
 
+  // button-m (main) : main button on dark green backgrounds
   section.hero.header-background
     .partition.hero-inner
+    
       h1.company-brand Downtown Donuts 
       p Family-Owned Since 1992
+      a.button-m(href="menu.pug") Menu
+      a.button-m(href="comment.pug") Comments 
 
   section.info
     h2.info-header About Us
     .partition.info-grid 
+
       article.info-box 
         h3 OPEN DAILY 
         p Mon-Fri 6AM-6PM
@@ -20,25 +25,30 @@ block content
         p (555) 867-5309
         p 123 Main Street, Downtown 
 
+        // button-s (secondary) : lesser button not on dark green background
         article.info-box 
         h3 ORDER ONLINE 
-        a.button-m(href="https://www.doordash.com" target="_blank") DoorDash
-        a.button-m(href="https://www.ubereats.com" target="_blank") UberEats
-        a.button-m(href="https://www.grubhub.com" target="_blank") GrubHub    
+        a.button-s(href="https://www.doordash.com" target="_blank") DoorDash
+        a.button-s(href="https://www.ubereats.com" target="_blank") UberEats
+        a.button-s(href="https://www.grubhub.com" target="_blank") GrubHub    
 
   section.favorites 
     h2.info-header Fan Favorites 
     p.info-header Try some our customers' favorite items! 
     .partition.info-grid 
+
       article.info-box 
         h3 Classic Glazed 
         p Our legendary original - light, fluffly, and perfectly glazed 
+
       article.info-box 
         h3 Chocolate Old Fashioned 
-        p Sour cream donut with rich chocolate glaze 
+        p Sour cream donut with rich chocolate glaze
+
       article.info-box 
         h3 Vanilla Chai Latte 
         p Spiced chai with vanilla and steamed milk 
+
       article.info-box 
         h3 Mocha
         p Espresso, chocolate, steamed milk, whipped cream

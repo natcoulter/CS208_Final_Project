@@ -3,7 +3,7 @@ var router = express.Router();
 
 /* route to home page */
 router.get('/', function(req, res) {
-  res.render('index', {pageTitle: 'Welcome', activePage: 'home'});
+  res.render('index', {pageTitle: 'Downtown Donuts', activePage: 'home'});
 });
 
 /* route to menu page */
