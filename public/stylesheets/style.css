@@ -4,6 +4,7 @@
   --seasalt: #F7F7F7; /* Used for backgrounds, and text on colored backgrounds */
   --cool-gray: #8C92AC; /* Used very sparingly for tertiary elements and small details */
   --black: #000000;
+  --white: #FFFFFF;
 }
 
 * {
@@ -61,7 +62,7 @@ body {
 
 /* Info partitions */
 .info-header {
-  background-color: var(--cool-gray);
+  background-color: var(--white);
   padding-left: 2rem;
 }
 .info-grid {
